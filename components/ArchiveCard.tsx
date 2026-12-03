@@ -9,7 +9,7 @@ export type ArchiveProject = {
   description: string;
   note?: string;
   tech: string[];
-  github: string;
+  github?: string;
   live: string | null;
   desktop: string | null;
   mobile: string | null;
@@ -75,15 +75,17 @@ export default function ArchiveCard({ project }: { project: ArchiveProject }) {
                       </button>
                     </div>
                     <div className="flex md:hidden gap-3 text-slate-400">
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`GitHub repository for ${project.name}`}
-                        className="hover:text-teal-300 transition-colors duration-200"
-                      >
-                        <GitHubIcon />
-                      </a>
+                      {project.github && (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`GitHub repository for ${project.name}`}
+                          className="hover:text-teal-300 transition-colors duration-200"
+                        >
+                          <GitHubIcon />
+                        </a>
+                      )}
                       {project.live && (
                         <a
                           href={project.live}
@@ -120,15 +122,17 @@ export default function ArchiveCard({ project }: { project: ArchiveProject }) {
                 )}
               </div>
               <div className={`gap-3 shrink-0 text-slate-400 ${hasToggle ? "hidden md:flex" : "flex"}`}>
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`GitHub repository for ${project.name}`}
-                  className="hover:text-teal-300 transition-colors duration-200"
-                >
-                  <GitHubIcon />
-                </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`GitHub repository for ${project.name}`}
+                    className="hover:text-teal-300 transition-colors duration-200"
+                  >
+                    <GitHubIcon />
+                  </a>
+                )}
                 {project.live && (
                   <a
                     href={project.live}

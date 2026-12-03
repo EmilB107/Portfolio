@@ -10,6 +10,16 @@ export const metadata: Metadata = {
 
 const projects: ArchiveProject[] = [
   {
+    name: "Fitness Haeven",
+    year: "2024",
+    description:
+      "A hobby project: a free fitness resource site with bodyweight and free-weight exercise libraries (form, muscle engagement, and progression guides), ready-to-follow workout routines grouped by equipment and split, an \"Unlocking Series\" for skills like the pull-up and pistol squat, BMI/BMR/TDEE/macro/ideal-weight calculators, a fitness glossary, and a site-wide community chat and feedback widget backed by Supabase.",
+    tech: ["Astro", "Tailwind CSS", "JavaScript", "Supabase", "Cloudflare"],
+    live: "https://fitnesshaeven.com/",
+    desktop: "/assets/imgs/fitnesshaeven.com_(XX-Large).png",
+    mobile: "/assets/imgs/fitnesshaeven.com_(Extra Small).png",
+  },
+  {
     name: "JCash",
     year: "2026",
     description:

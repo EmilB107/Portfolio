@@ -6,9 +6,9 @@ export default function About() {
       </div>
       <div className="flex flex-col gap-4">
         <p className="text-slate-400 leading-relaxed">
-          I'm a{" "}
+          I&apos;m a{" "}
           <span className="text-teal-300">Computer Science graduate</span> based in the Philippines
-          who enjoys building clean, responsive web experiences. I've worked across different
+          who enjoys building clean, responsive web experiences. I&apos;ve worked across different
           environments, from supporting educational platforms at{" "}
           <span className="text-teal-300">Cerebro</span>, a Philippines-based ed-tech company, to
           shipping production frontend work at{" "}
@@ -18,7 +18,7 @@ export default function About() {
           I like working where design meets engineering: turning Figma mocks into{" "}
           <span className="text-teal-300">pixel-perfect, accessible interfaces</span> and building
           features that feel polished end-to-end. My day-to-day stack is{" "}
-          <span className="text-teal-300">Next.js, React, and Tailwind CSS</span>, and I've been
+          <span className="text-teal-300">Next.js, React, and Tailwind CSS</span>, and I&apos;ve been
           going deeper into the backend too, building a full-stack wallet app with{" "}
           <span className="text-teal-300">Spring Boot, Angular, and PostgreSQL</span> that handles
           authentication, ledger-based transfers, and automated testing.
