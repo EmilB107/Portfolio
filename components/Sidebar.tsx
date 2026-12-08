@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const navItems = ["about", "experience", "projects", "contact"];
+const navItems = ["about", "experience", "projects", "certifications", "contact"];
 
 export default function Sidebar() {
   const [activeSection, setActiveSection] = useState("about");
